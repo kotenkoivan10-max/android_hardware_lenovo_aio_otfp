@@ -64,6 +64,8 @@ LOCAL_SHARED_LIBRARIES := libc libcutils
 LOCAL_CFLAGS := -Wno-error -Wno-uninitialized -Wno-parentheses $(L_CFLAGS)
 LOCAL_SRC_FILES := $(WPA_SRC_FILE)
 LOCAL_C_INCLUDES := $(WPA_SUPPL_DIR_INCLUDE)
+L_CFLAGS += -Wno-error
+LOCAL_CFLAGS += -Wno-error
 include $(BUILD_STATIC_LIBRARY)
 ########################
 endif

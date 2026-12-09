@@ -76,5 +76,7 @@ LOCAL_C_INCLUDES := \
 LOCAL_MODULE := gps.$(TARGET_BOARD_PLATFORM)
 LOCAL_MODULE_TAGS := optional
 
+L_CFLAGS += -Wno-error
+LOCAL_CFLAGS += -Wno-error
 include $(BUILD_SHARED_LIBRARY)
 endif

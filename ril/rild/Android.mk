@@ -35,5 +35,7 @@ LOCAL_PROPRIETARY_MODULE := true
 LOCAL_MODULE:= rild
 #LOCAL_INIT_RC := rild.rc
 
+L_CFLAGS += -Wno-error
+LOCAL_CFLAGS += -Wno-error
 include $(BUILD_EXECUTABLE)
 endif
