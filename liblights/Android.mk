@@ -48,6 +48,8 @@ LOCAL_SHARED_LIBRARIES := liblog
 
 LOCAL_MODULE := lights.$(TARGET_BOARD_PLATFORM)
 
+LOCAL_CFLAGS += -Wno-error -Wno-format -Wno-unused-parameter -Wno-sign-compare
+LOCAL_CPPFLAGS += -Wno-error -Wno-format -Wno-unused-parameter
 include $(BUILD_SHARED_LIBRARY)
 
 endif # mt6752

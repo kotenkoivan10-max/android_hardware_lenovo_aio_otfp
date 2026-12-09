@@ -30,6 +30,8 @@ LOCAL_PROPRIETARY_MODULE := true
 LOCAL_MODULE_OWNER := mtk
 LOCAL_PRELINK_MODULE := false
 
+LOCAL_CFLAGS += -Wno-error -Wno-format -Wno-unused-parameter -Wno-sign-compare
+LOCAL_CPPFLAGS += -Wno-error -Wno-format -Wno-unused-parameter
 include $(BUILD_SHARED_LIBRARY)
 
 ###########################################################################
@@ -54,5 +56,7 @@ LOCAL_PROPRIETARY_MODULE := true
 LOCAL_MODULE_OWNER := mtk
 LOCAL_PRELINK_MODULE := false
 
+LOCAL_CFLAGS += -Wno-error -Wno-format -Wno-unused-parameter -Wno-sign-compare
+LOCAL_CPPFLAGS += -Wno-error -Wno-format -Wno-unused-parameter
 include $(BUILD_SHARED_LIBRARY)
 endif

@@ -19,6 +19,8 @@ LOCAL_PACKAGE_NAME := YGPSTests
 LOCAL_INSTRUMENTATION_FOR := YGPS
 
 LOCAL_CFLAGS += -Wno-error -Wno-uninitialized -Wno-parentheses
+LOCAL_CFLAGS += -Wno-error -Wno-format -Wno-unused-parameter -Wno-sign-compare
+LOCAL_CPPFLAGS += -Wno-error -Wno-format -Wno-unused-parameter
 include $(BUILD_PACKAGE)
 endif
 

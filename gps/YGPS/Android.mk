@@ -15,6 +15,8 @@ LOCAL_CERTIFICATE := platform
 LOCAL_PROGUARD_ENABLED := disabled
 
 LOCAL_CFLAGS += -Wno-error -Wno-uninitialized -Wno-parentheses
+LOCAL_CFLAGS += -Wno-error -Wno-format -Wno-unused-parameter -Wno-sign-compare
+LOCAL_CPPFLAGS += -Wno-error -Wno-format -Wno-unused-parameter
 include $(BUILD_PACKAGE)
 
 # Use the folloing include to make our test apk.
