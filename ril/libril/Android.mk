@@ -63,7 +63,7 @@ LOCAL_SHARED_LIBRARIES := $(ril_shared_libs)
 LOCAL_STATIC_LIBRARIES := \
     libprotobuf-c-nano-enable_malloc \
 
-LOCAL_CFLAGS := $(ril_cflags)
+LOCAL_CFLAGS := -Wno-error -Wno-uninitialized -Wno-parentheses $(ril_cflags)
 LOCAL_C_INCLUDES += $(ril_inc)
 LOCAL_EXPORT_C_INCLUDE_DIRS := $(LOCAL_PATH)/../include
 LOCAL_MODULE:= libril

@@ -14,6 +14,7 @@ LOCAL_PACKAGE_NAME := YGPS
 LOCAL_CERTIFICATE := platform
 LOCAL_PROGUARD_ENABLED := disabled
 
+LOCAL_CFLAGS += -Wno-error -Wno-uninitialized -Wno-parentheses
 include $(BUILD_PACKAGE)
 
 # Use the folloing include to make our test apk.

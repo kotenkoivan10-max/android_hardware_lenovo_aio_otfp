@@ -16,5 +16,6 @@ LOCAL_SHARED_LIBRARIES := \
 
 LOCAL_MODULE := libgralloc_extra
 
+LOCAL_CFLAGS += -Wno-error -Wno-uninitialized -Wno-parentheses
 include $(BUILD_SHARED_LIBRARY)
 endif

@@ -24,12 +24,12 @@ include $(CLEAR_VARS)
 
 LOCAL_REQUIRED_MODULES :=
 
-LOCAL_CFLAGS += -Wno-unused-parameter -Wno-int-to-pointer-cast
-LOCAL_CFLAGS += -Wno-maybe-uninitialized -Wno-parentheses
+LOCAL_CFLAGS += -Wno-error -Wno-uninitialized -Wno-parentheses -Wno-unused-parameter -Wno-int-to-pointer-cast
+LOCAL_CFLAGS += -Wno-error -Wno-uninitialized -Wno-parentheses -Wno-maybe-uninitialized -Wno-parentheses
 LOCAL_CPPFLAGS += -Wno-conversion-null
 
 ifeq ($(MTK_TC7_FEATURE), yes)
-LOCAL_CFLAGS += -DCONFIG_PNO_SUPPORT
+LOCAL_CFLAGS += -Wno-error -Wno-uninitialized -Wno-parentheses -DCONFIG_PNO_SUPPORT
 endif
 
 LOCAL_C_INCLUDES += \

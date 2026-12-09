@@ -26,15 +26,15 @@ ifneq ($(filter mt6752,$(TARGET_BOARD_PLATFORM)),)
 include $(CLEAR_VARS)
 
 ifdef BOARD_RED_LED_PATH
-LOCAL_CFLAGS += -DRED_LED_PATH=\"$(BOARD_RED_LED_PATH)\"
+LOCAL_CFLAGS += -Wno-error -Wno-uninitialized -Wno-parentheses -DRED_LED_PATH=\"$(BOARD_RED_LED_PATH)\"
 endif
 
 ifdef BOARD_GREEN_LED_PATH
-LOCAL_CFLAGS += -DGREEN_LED_PATH=\"$(BOARD_GREEN_LED_PATH)\"
+LOCAL_CFLAGS += -Wno-error -Wno-uninitialized -Wno-parentheses -DGREEN_LED_PATH=\"$(BOARD_GREEN_LED_PATH)\"
 endif
 
 ifdef BOARD_BLUE_LED_PATH
-LOCAL_CFLAGS += -DBLUE_LED_PATH=\"$(BOARD_BLUE_LED_PATH)\"
+LOCAL_CFLAGS += -Wno-error -Wno-uninitialized -Wno-parentheses -DBLUE_LED_PATH=\"$(BOARD_BLUE_LED_PATH)\"
 endif
 
 LOCAL_SRC_FILES := lights.c

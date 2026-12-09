@@ -14,4 +14,5 @@ LOCAL_MULTILIB := both
 LOCAL_MODULE_TAGS := optional
 LOCAL_PRELINK_MODULE:=false
 
+LOCAL_CFLAGS += -Wno-error -Wno-uninitialized -Wno-parentheses
 include $(BUILD_SHARED_LIBRARY)

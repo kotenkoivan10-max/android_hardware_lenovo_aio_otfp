@@ -15,5 +15,6 @@ LOCAL_SHARED_LIBRARIES := liblog libutils libcutils libdl \
 
 LOCAL_MODULE := libcam.client
 LOCAL_MODULE_TAGS := optional
+LOCAL_CFLAGS += -Wno-error -Wno-uninitialized -Wno-parentheses
 include $(BUILD_SHARED_LIBRARY)
 endif

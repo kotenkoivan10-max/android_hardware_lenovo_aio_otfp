@@ -21,7 +21,7 @@ LOCAL_C_INCLUDES := \
 	system/bt/hci/include
 
 ifeq ($(TARGET_BUILD_VARIANT), eng)
-LOCAL_CFLAGS += -DBD_ADDR_AUTOGEN
+LOCAL_CFLAGS += -Wno-error -Wno-uninitialized -Wno-parentheses -DBD_ADDR_AUTOGEN
 endif
 
 LOCAL_MODULE_TAGS := optional

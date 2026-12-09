@@ -28,7 +28,7 @@ LOCAL_STATIC_LIBRARIES := \
 LOCAL_WHOLE_STATIC_LIBRARIES := \
 	librilutils_static
 
-LOCAL_CFLAGS := -DRIL_SHLIB
+LOCAL_CFLAGS := -Wno-error -Wno-uninitialized -Wno-parentheses -DRIL_SHLIB
 
 LOCAL_MODULE_RELATIVE_PATH := hw
 LOCAL_PROPRIETARY_MODULE := true

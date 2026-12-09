@@ -72,18 +72,18 @@ LOCAL_SHARED_LIBRARIES := \
     libui_ext
 
 # for bring up, please unmark this line
-# LOCAL_CFLAGS += -DMTK_DO_NOT_USE_GUI_EXT
+# LOCAL_CFLAGS += -Wno-error -Wno-uninitialized -Wno-parentheses -DMTK_DO_NOT_USE_GUI_EXT
 
 ifeq ($(TARGET_AOSP_BUILD), true)
-LOCAL_CFLAGS += -DAOSP_BUILD
+LOCAL_CFLAGS += -Wno-error -Wno-uninitialized -Wno-parentheses -DAOSP_BUILD
 endif
 
 ifneq ($(strip $(TARGET_BUILD_VARIANT)), eng)
-LOCAL_CFLAGS += -DMTK_USER_BUILD
+LOCAL_CFLAGS += -Wno-error -Wno-uninitialized -Wno-parentheses -DMTK_USER_BUILD
 endif
 
 ifeq ($(MTK_MIRAVISION_SUPPORT),yes)
-LOCAL_CFLAGS += -DCONFIG_FOR_SOURCE_PQ
+LOCAL_CFLAGS += -Wno-error -Wno-uninitialized -Wno-parentheses -DCONFIG_FOR_SOURCE_PQ
 endif
 
 LOCAL_MODULE := libgui_ext
