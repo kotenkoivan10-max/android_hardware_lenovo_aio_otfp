@@ -32,7 +32,7 @@ LOCAL_PRELINK_MODULE := false
 
 LOCAL_CFLAGS += -Wno-error -Wno-format -Wno-unused-parameter -Wno-sign-compare
 LOCAL_CPPFLAGS += -Wno-error -Wno-format -Wno-unused-parameter
-LOCAL_LDFLAGS += -fuse-ld=bfd -Wl,--allow-shlib-undefined
+LOCAL_LDFLAGS += -fuse-ld=gold -Wl,--no-fatal-warnings -Wl,--allow-shlib-undefined
 include $(BUILD_SHARED_LIBRARY)
 
 ###########################################################################
@@ -59,6 +59,6 @@ LOCAL_PRELINK_MODULE := false
 
 LOCAL_CFLAGS += -Wno-error -Wno-format -Wno-unused-parameter -Wno-sign-compare
 LOCAL_CPPFLAGS += -Wno-error -Wno-format -Wno-unused-parameter
-LOCAL_LDFLAGS += -fuse-ld=bfd -Wl,--allow-shlib-undefined
+LOCAL_LDFLAGS += -fuse-ld=gold -Wl,--no-fatal-warnings -Wl,--allow-shlib-undefined
 include $(BUILD_SHARED_LIBRARY)
 endif
